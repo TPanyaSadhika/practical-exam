@@ -1,0 +1,67 @@
+* {  
+  margin: 0;  
+  padding: 0;  
+  box-sizing: border-box;  
+}  
+body {  
+  font-family: Arial, sans-serif;  
+  display: flex;  
+  justify-content: center;  
+  align-items: center;  
+  background-color: #f4f4f4;  
+}  
+.parent {  
+  height:100vh;  
+  width: 100vw;  
+  display: grid;  
+  
+  grid-template-columns:25% 25% 25% 25% ;  
+  grid-template-rows: 15% 25% 45% 15%;  
+  gap: 10px;  
+}  
+.header {  
+  grid-column: 1 / 5;  
+  grid-row:1/2;  
+  background-color: #f4511e;  
+  padding: 20px;  
+  text-align: center;  
+  color: white;  
+}  
+/* Flexbox container for Small Boxes */  
+.small-boxes {  
+  grid-column: 1 / 4; /* Occupies columns 1 to 3 in second row */  
+  grid-row: 2 / 3;    /* Positioned in the second row */  
+  display: flex;  
+  gap: 10px;  
+  justify-content: space-between; /* Adjust spacing between boxes */  
+}  
+.small-box1, .small-box2, .small-box3 {  
+  flex: 1; /* Makes all boxes take equal space */  
+  background-color: #f4511e;  
+  padding: 20px;  
+  color: white;  
+  text-align: center;  
+}  
+.sidebar {  
+  grid-column: 4 / 5;  
+  grid-row: 2 / 4;  
+  background-color: #f4511e;  
+  padding: 20px;  
+  color: white;  
+  text-align: center;  
+}  
+.main-content {  
+  grid-column: 1 / 4;  
+  grid-row: 3 / 4;  
+  background-color: #f4511e;  
+  padding: 20px;  
+  color: white;  
+  text-align: center;  
+}  
+.footer {  
+  grid-column: 1 / 5;  
+  background-color: #f4511e;  
+  padding: 20px;  
+  text-align: center;  
+  color: white;  
+}
